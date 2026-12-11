@@ -1,0 +1,21 @@
+{
+    "catalog_website": "tbd",
+
+    "mqtt_info": {
+        "mqtt_broker": "broker.hivemq.com",
+        "mqtt_port": 1883
+    },
+
+    "mqtt_topics":{
+        
+    },
+
+    "microservices": [],
+    "admin" : {
+        "id" : "tbd"
+    },
+
+    "users" :{  
+
+    }
+}
