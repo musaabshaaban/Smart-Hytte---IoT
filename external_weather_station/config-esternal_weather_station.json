@@ -1,0 +1,16 @@
+{
+    "catalog_website": "",
+    "mqtt_info":{
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientID": "weather_station"
+    },
+
+    "meteo_website_url": "https://api.open-meteo.com/v1/forecast",
+    "params": {
+        "latitude": 45.5608,
+        "longitude": 8.0511,
+        "hourly": ["temperature_2m", "snow_depth", "precipitation_probability", "rain", "snowfall"]
+    },
+    "update_frequency_hour": 1
+}
